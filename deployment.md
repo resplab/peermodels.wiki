@@ -4,7 +4,9 @@ A 'Model' in PRISM is an R package. The principle behind PRISM is minimal enforc
 
 For example, this simple function that returns the input parameter and a status=0 variable satisfies all the requirements for PRISM:
 
-`model_run <- function(...)`
-`{`
-   `return(list(status=0,...))`
-`}`
+```{R}
+model_run <- function(...)
+{
+   return(list(status=0,...))
+}
+```
